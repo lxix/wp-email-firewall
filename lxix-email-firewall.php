@@ -4,7 +4,7 @@
  * Plugin Name: lxix Email Firewall
  * Plugin URI: https://github.com/lxix/wp-email-firewall
  * Description: Suppresses emails sent to blocked email addresses and domains.
- * Version: 1.2.0
+ * Version: 1.2.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: lxix

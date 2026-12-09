@@ -2,9 +2,9 @@
 Contributors: lxix
 Tags: email, blocklist, spam, contact form, woocommerce
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: Apache-2.0
 License URI: https://www.apache.org/licenses/LICENSE-2.0
 
@@ -87,6 +87,9 @@ Every field of the submission. If any of them holds a blocked email address, the
 Its settings, its log table, its scheduled cleanup task and the marks it adds to logged Fluent Forms entries, on every site of a multisite network.
 
 == Changelog ==
+
+= 1.2.1 =
+* Tested with WordPress 7.2.
 
 = 1.2.0 =
 * New: Forminator, MetForm, Ninja Forms, SureForms and Formidable Forms integrations.
